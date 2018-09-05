@@ -10,6 +10,9 @@ As per the Design Value Index (DVI), an investment tool shows that companies tha
 After an application or site is developed and launched, the developers make adjustments and add new styles as per the release iterations. Many different developers work on the large application, each append new components to the sprawling application. Over the period, the application becomes complex with huge CSS styles and most of the components are difficult to reuse.
 # What is UX Design Book?
 A UX Design Book is a consolidated document of front-end styles, which details all the UI elements and coded modules of the site or application. UX Design Book also documents the visual language, such as header styles and color palettes, used to create the site. Hence, it’s a one-stop place for the engineering team including product owners, architects, front-end designers, and developers to refer for each site changes and iterations. Most of the organizations have their own UX design guidelines.
+
+***
+
 # Why Should we refer UX Design Book?
 As the team grows and changes over time, the UX Design Book helps you in following ways. 
 *  ## Organizing the Content
@@ -18,8 +21,10 @@ The content, structure, and layout of the application or site at one place. This
 This UX design approach forces you to think how a feature works in relation to the whole site, rather than just adding more pages. Starting development by creating a style guide makes a lot more sense than developing on a page-by-page basis.
 * ## Easier to Test
 A unified Design Book makes it easier to spot where your design breaks. It’s simple to check how components adapt to different screen widths, test for browser bugs and develop print style sheets when everything is on the same page.
-# Why Should we refer UX Design Book?
+
 ***
+
+# Why Should we refer UX Design Book?
 ## Shared Vocabulary
 The UX Design Book creates a shared vocabulary of names for the UI components such as Masthead, Aggregate Status Card, Toast Notifications, and so on, so that multiple teams can refer to the UX Design Book and have a shared understanding for each UI components. 
 * ## Useful Reference
