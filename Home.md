@@ -3,6 +3,9 @@ UX is about how a user feels when interfacing with a system. This includes a web
 UX design focuses on designing the end-to-end experience of a certain product. UX design is used to scale the products in an organization which has a high degree of influence with its customer.
 UX Design sees a growing level of investment to support its growing influence. Good UX design boils down to a useful experience for customers. 
 As per the Design Value Index (DVI), an investment tool shows that companies that integrate design thinking into their corporate strategy can outpace industry peers by as much as 228%.
+
+***
+
 # Why we need a UX Design Book?
 After an application or site is developed and launched, the developers make adjustments and add new styles as per the release iterations. Many different developers work on the large application, each append new components to the sprawling application. Over the period, the application becomes complex with huge CSS styles and most of the components are difficult to reuse.
 # What is UX Design Book?
@@ -16,6 +19,7 @@ This UX design approach forces you to think how a feature works in relation to t
 * ## Easier to Test
 A unified Design Book makes it easier to spot where your design breaks. It’s simple to check how components adapt to different screen widths, test for browser bugs and develop print style sheets when everything is on the same page.
 # Why Should we refer UX Design Book?
+***
 ## Shared Vocabulary
 The UX Design Book creates a shared vocabulary of names for the UI components such as Masthead, Aggregate Status Card, Toast Notifications, and so on, so that multiple teams can refer to the UX Design Book and have a shared understanding for each UI components. 
 * ## Useful Reference
